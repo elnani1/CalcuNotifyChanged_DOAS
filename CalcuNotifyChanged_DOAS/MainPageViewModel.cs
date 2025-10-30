@@ -4,9 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
+using PropertyChanged;
 
 namespace CalcuNotifyChanged_DOAS
 {
+    [AddINotifyPropertyChangedInterface]
     internal class MainPageViewModel
     {
         public int Num1 { get; set; }

@@ -11,7 +11,7 @@
 
             <Entry Placeholder="Número 1" Text="{Binding Num1}" />
             <Entry Placeholder="Número 2" Text="{Binding Num2}" />
-            <Entry Placeholder="Resultado" />
+            <Entry Placeholder="Resultado" Text="{Binding Result}" />
             <Button Command="{Binding SumarCommand}" HorizontalOptions="Center" Text="Sumar" />  
         </VerticalStackLayout>
     </ScrollView>
